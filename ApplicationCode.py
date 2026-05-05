@@ -25,3 +25,29 @@ def lambda_handler(event, context):
             )
     else:
         print("No Records found")
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Example: Add Two Numbers
+import json
+def lambda_handler(event, context):
+    a = event.get('num1', 0)
+    b = event.get('num2', 0)
+    result = a + b
+    return {
+        'statusCode': 200,
+        'body': json.dumps({
+            'sum': result
+        })
+    }
